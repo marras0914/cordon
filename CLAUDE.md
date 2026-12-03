@@ -134,12 +134,12 @@ npm username: `marras0914`
 GitHub repo: `github.com/marras0914/cordon`
 npm org: `getcordon` (org name `cordon` was taken)
 
-**Published versions (verified against the registry 2026-07-28):**
+**Published versions (verified against the registry 2026-12-03):**
 - `@getcordon/policy@0.4.1` (sdk role; renamed from `cordon-sdk` on 2026-05-02)
-- `@getcordon/core@0.5.1`
+- `@getcordon/core@0.5.2`
 - `@getcordon/cli@0.4.3` (renamed from `cordon-cli` on 2026-05-02; bin name still `cordon`)
 
-Recent milestones: `0.4.1`/`0.5.1` (2026-07-24) shipped plug-and-play Slack; `cli@0.4.2` (2026-07-27) added `cordon replay`; `cli@0.4.3` (2026-07-28) is a docs-only release that put the replay documentation on the npm page (dist byte-identical to 0.4.2). **A README edit does not reach npm until the next publish** — the npm package page renders the README from the published tarball, so doc-only fixes need a version bump to become visible there (they show on GitHub immediately).
+Recent milestones: `0.4.1`/`0.5.1` (2026-07-24) shipped plug-and-play Slack; `cli@0.4.2` (2026-07-27) added `cordon replay`; `cli@0.4.3` (2026-07-28) is a docs-only release that put the replay documentation on the npm page (dist byte-identical to 0.4.2); `core@0.5.2` (2026-12-03) makes the HTTP gateway serve one MCP session per client (#1) and sends `timeoutMs` with Slack approvals — no cli release needed, since cli depends on core `*`. Publishing from Git Bash: use forward slashes in paths (bash eats backslashes), e.g. `npm publish C:/path/to/pkg.tgz`. **A README edit does not reach npm until the next publish** — the npm package page renders the README from the published tarball, so doc-only fixes need a version bump to become visible there (they show on GitHub immediately).
 
 The unscoped names `cordon-sdk` and `cordon-cli` are deprecated on npm with migration pointers. They still resolve, but `npm install` warns users to switch.
 
