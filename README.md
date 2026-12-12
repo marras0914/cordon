@@ -529,7 +529,8 @@ MIT — see [LICENSE](./LICENSE) for details.
   <a href="https://getcordon.com/privacy/">Privacy</a> ·
   <a href="https://getcordon.com/terms/">Terms</a> ·
   <a href="mailto:support@getcordon.com">Support</a> ·
-  <a href="mailto:partners@getcordon.com">Partners</a>
+  <a href="mailto:partners@getcordon.com">Partners</a> &middot;
+  <a href="https://marcoarras.com">Marco Arras</a>
   <br/>
   © 2026 Elephant Tortoise LLC
 </p>
